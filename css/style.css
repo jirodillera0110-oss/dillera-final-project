@@ -1,0 +1,444 @@
+
+/* Small custom touches; layout and components primarily use Tailwind CSS. */
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-padding-top: 5.5rem;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+::selection {
+  background: #c9d9c8;
+  color: #183d32;
+}
+
+/* HERO SECTION */
+.hero-pattern {
+  background-color: #f5f4ec;
+  background-image:
+    radial-gradient(circle at 8% 18%, rgba(145,169,149,.20) 0 1px, transparent 1.5px),
+    radial-gradient(circle at 85% 72%, rgba(100,125,104,.12) 0 1px, transparent 1.5px);
+  background-size: 22px 22px, 28px 28px;
+}
+
+.nav-link {
+  color: rgba(24,61,50,.68);
+  transition: color .2s ease;
+}
+
+.nav-link:hover {
+  color: #244f40;
+}
+
+.photo-frame {
+  min-height: 390px;
+}
+
+.photo-fallback {
+  display: none;
+}
+
+/* SECTION HEADINGS */
+.section-kicker {
+  color: #647d68;
+  font-size: .7rem;
+  font-weight: 700;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+}
+
+.section-title {
+  color: #183d32;
+  font-family: "DM Serif Display", serif;
+  font-size: clamp(3.2rem, 7vw, 5.5rem);
+  line-height: .98;
+  letter-spacing: -.04em;
+}
+
+/* SKILLS SECTION */
+.skill-card {
+  position: relative;
+  min-height: 230px;
+  overflow: hidden;
+  border: 1px solid rgba(24,61,50,.12);
+  border-radius: 1.25rem;
+  background: #fbfaf5;
+  padding: 1.6rem;
+  transition: transform .25s, box-shadow .25s;
+}
+
+.skill-card:hover,
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 45px rgba(24,61,50,.10);
+}
+
+.skill-number {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  color: rgba(24,61,50,.35);
+  font-size: .7rem;
+  font-weight: 700;
+}
+
+.skill-icon {
+  display: grid;
+  width: 2.8rem;
+  height: 2.8rem;
+  place-items: center;
+  border-radius: 1rem;
+  background: #e3eadf;
+  color: #244f40;
+  font-size: 1.3rem;
+}
+
+.skill-card h3 {
+  margin-top: 1.25rem;
+  font-family: "DM Serif Display", serif;
+  font-size: 1.65rem;
+}
+
+.skill-card p {
+  margin-top: .35rem;
+  color: #647d68;
+  font-size: .78rem;
+  font-weight: 700;
+}
+
+.skill-note {
+  display: block;
+  margin-top: .85rem;
+  max-width: 18rem;
+  color: rgba(24,61,50,.58);
+  font-size: .78rem;
+  line-height: 1.6;
+}
+
+/* DARK SKILL CARD */
+.skill-card-dark {
+  background: #244f40;
+  color: #f5f4ec;
+  border-color: #244f40;
+}
+
+.skill-card-dark .skill-number {
+  color: rgba(245,244,236,.45);
+}
+
+.skill-card-dark .skill-icon {
+  background: rgba(245,244,236,.13);
+  color: #dce8d9;
+}
+
+.skill-card-dark p {
+  color: #c1d3c1;
+}
+
+.skill-card-dark .skill-note {
+  color: rgba(245,244,236,.65);
+}
+
+/* PROJECTS SECTION */
+.project-card {
+  overflow: hidden;
+  border: 1px solid rgba(24,61,50,.10);
+  border-radius: 1.5rem;
+  background: #fbfaf5;
+  transition: transform .25s, box-shadow .25s;
+}
+
+.project-visual {
+  position: relative;
+  display: grid;
+  min-height: 245px;
+  place-items: center;
+  overflow: hidden;
+  padding: 2rem;
+}
+
+.project-visual-one {
+  background: #dce7dc;
+}
+
+.project-visual-two {
+  background: #c5d5c2;
+}
+
+.project-visual-three {
+  background: #e7e9dc;
+}
+
+.project-index {
+  position: absolute;
+  bottom: 1rem;
+  right: 1.25rem;
+  color: rgba(24,61,50,.55);
+  font-size: .7rem;
+  font-weight: 700;
+  letter-spacing: .1em;
+}
+
+.project-type {
+  border-radius: 99px;
+  background: #e3eadf;
+  padding: .4rem .7rem;
+  color: #48664f;
+  font-size: .65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+}
+
+/* STUDENT MANAGEMENT SYSTEM MOCKUP */
+
+/* VELTRIX PROJECT PREVIEW */
+.veltrix-card {
+  width: min(100%, 310px);
+  min-height: 185px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  background: #fbfaf5;
+  border: 1px solid rgba(24, 61, 50, 0.08);
+  border-radius: 16px;
+  box-shadow: 0 18px 35px rgba(24, 61, 50, 0.13);
+  transform: rotate(3deg);
+}
+
+.veltrix-card strong {
+  font-family: "DM Serif Display", serif;
+  font-size: 29px;
+  line-height: 1.05;
+}
+
+.veltrix-card p,
+.veltrix-card span {
+  color: #789080;
+  font-size: 8px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.veltrix-card h3 {
+  margin: 13px 0;
+  color: #183d32;
+  font-family: Georgia, serif;
+  font-size: 30px;
+  line-height: 1.05;
+  letter-spacing: -1px;
+}
+
+.veltrix-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 17px;
+  border: none;
+  border-radius: 30px;
+  background: #244f40;
+  color: #fbfaf5;
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* AGRIBENEFICIARY PROJECT MOCKUP */
+.agri-card {
+  display: flex;
+  width: min(100%, 330px);
+  min-height: 175px;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: 15px;
+  background: #244f40;
+  padding: 22px;
+  color: #f5f4ec;
+  box-shadow: 0 18px 35px rgba(24,61,50,.15);
+  transform: rotate(3deg);
+}
+
+.agri-card span {
+  font-size: 8px;
+  letter-spacing: .16em;
+  color: #c5d5c2;
+}
+
+.agri-card strong {
+  font-family: "DM Serif Display", serif;
+  font-size: 29px;
+  line-height: 1.05;
+}
+
+.agri-row {
+  display: flex;
+  gap: 7px;
+}
+
+.agri-row i {
+  height: 5px;
+  flex: 1;
+  border-radius: 9px;
+  background: #91a995;
+}
+
+.agri-card small {
+  font-size: 7px;
+  letter-spacing: .13em;
+  color: #c5d5c2;
+}
+
+/* PHOTO GALLERY PROJECT MOCKUP */
+.gallery-grid {
+  display: grid;
+  width: min(100%, 300px);
+  grid-template-columns: repeat(3, 1fr);
+  gap: 7px;
+  transform: rotate(3deg);
+}
+
+.gallery-grid i {
+  aspect-ratio: 1;
+  border-radius: 9px;
+  background: linear-gradient(145deg, #78977b, #c6d4b9);
+}
+
+.gallery-grid i:nth-child(2),
+.gallery-grid i:nth-child(5) {
+  background: linear-gradient(145deg, #c58b69, #e4c7a9);
+}
+
+.gallery-grid i:nth-child(3),
+.gallery-grid i:nth-child(4) {
+  background: linear-gradient(145deg, #355f4b, #9db69a);
+}
+
+
+/* EXHIBITION SECTION */
+.exhibition-section {
+  background: #f5f4ec;
+  padding: 100px 0;
+}
+
+.exhibition-container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 0 25px;
+}
+
+.exhibition-heading {
+  margin-bottom: 45px;
+}
+
+.exhibition-label {
+  display: inline-block;
+  margin-bottom: 15px;
+  color: #718878;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .18em;
+}
+
+.exhibition-heading p {
+  max-width: 1200px;
+  margin-top: 18px;
+  color: #78877c;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* THREE-IMAGE GRID */
+.exhibition-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.exhibition-item {
+  min-width: 0;
+}
+
+.exhibition-image {
+  height: 340px;
+  overflow: hidden;
+  border-radius: 15px;
+  background: #dce5d9;
+}
+
+.exhibition-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform .5s ease;
+}
+
+.exhibition-item:hover img {
+  transform: scale(1.06);
+}
+
+/* IMAGE CAPTIONS */
+.exhibition-caption {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 17px;
+}
+
+.exhibition-caption h3 {
+  color: #244f40;
+  font-family: Georgia, serif;
+  font-size: 17px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .exhibition-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .exhibition-image {
+    height: 280px;
+  }
+}
+
+@media (max-width: 520px) {
+  .exhibition-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .exhibition-image {
+    height: 320px;
+  }
+}
+
+/* CONTACT SECTION */
+.contact-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: 1px solid rgba(245,244,236,.20);
+  padding: 1rem 0;
+  color: #f5f4ec;
+  font-size: .9rem;
+  transition: color .2s ease, padding .2s ease;
+}
+
+.contact-link:hover {
+  color: #b8cbb7;
+  padding-left: .35rem;
+}
+
+.contact-link span {
+  color: #91a995;
+}

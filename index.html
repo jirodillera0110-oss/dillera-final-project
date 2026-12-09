@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The personal portfolio of Jiro Dillera, an Information Technology student exploring web development, programming, and interface design.">
+  <meta name="theme-color" content="#f5f4ec">
+
+  <title>JD.Space</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: "#F5F4EC",
+            paper: "#FBFAF5",
+            ink: "#183D32",
+            forest: "#244F40",
+            sage: "#91A995",
+            mist: "#E3EADF",
+            moss: "#647D68",
+            clay: "#C58B69"
+          },
+          fontFamily: {
+            sans: ["DM Sans", "sans-serif"],
+            display: ["DM Serif Display", "serif"]
+          },
+          boxShadow: {
+            soft: "0 18px 50px rgba(24, 61, 50, 0.09)"
+          }
+        }
+      }
+    }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-cream text-ink font-sans antialiased">
+
+  <!-- NAVIGATION -->
+  <header class="sticky top-0 z-50 border-b border-ink/10 bg-cream/90 backdrop-blur-md">
+    <nav class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4 md:px-8" aria-label="Main navigation">
+
+      <a href="#home" class="font-display text-2xl tracking-tight">
+        JD<span class="text-moss">.</span>
+      </a>
+
+      <div class="hidden items-center gap-7 text-sm font-semibold md:flex">
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#video">Introduction</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="rounded-full bg-ink px-5 py-2.5 text-cream transition hover:bg-forest" href="#contact">Let's talk ↗</a>
+      </div>
+
+      <a href="#contact" class="rounded-full border border-ink/20 px-4 py-2 text-xs font-bold md:hidden">
+        CONTACT ↗
+      </a>
+
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- 1. HERO SECTION -->
+    <section id="home" class="hero-pattern relative overflow-hidden">
+      <div class="mx-auto grid max-w-6xl items-center gap-12 px-5 py-16 md:grid-cols-[1.15fr_.85fr] md:px-8 md:py-24">
+
+        <div class="relative z-10">
+
+          <div class="mb-7 inline-flex items-center gap-2 rounded-full border border-moss/25 bg-paper/80 px-4 py-2 text-xs font-bold uppercase tracking-[.18em] text-moss">
+            <span class="h-2 w-2 rounded-full bg-moss"></span>
+            Information Technology Student
+          </div>
+
+          <p class="mb-3 text-sm font-semibold uppercase tracking-[.22em] text-moss">
+            Hello, I'm
+          </p>
+
+          <h1 class="font-display text-6xl leading-[.98] tracking-tight text-ink sm:text-7xl lg:text-8xl">
+            Jiro<br>
+            <span class="italic text-moss">Dillera</span>
+          </h1>
+
+          <p class="mt-7 max-w-xl text-lg leading-8 text-ink/70">
+            I'm an IT student learning to turn ideas into useful digital experiences through code, design, and curiosity.
+          </p>
+
+          <div class="mt-9 flex flex-wrap items-center gap-3">
+            <a href="#projects" class="rounded-full bg-ink px-6 py-3.5 text-sm font-bold text-cream shadow-soft transition hover:-translate-y-1 hover:bg-forest">
+              Explore my work <span aria-hidden="true">↗</span>
+            </a>
+
+            <a href="#about" class="rounded-full border border-ink/20 px-6 py-3.5 text-sm font-bold transition hover:bg-mist">
+              A little about me
+            </a>
+          </div>
+
+          <div class="mt-12 flex items-center gap-3 text-xs font-semibold uppercase tracking-[.16em] text-ink/45">
+            <span class="h-px w-10 bg-sage"></span>
+            Based in Roxas City, Philippines
+          </div>
+
+        </div>
+
+        <div class="relative mx-auto w-full max-w-md">
+
+          <div class="absolute -right-5 -top-5 h-28 w-28 rounded-full border border-sage/70"></div>
+          <div class="absolute -bottom-6 -left-6 h-36 w-36 rounded-full bg-mist"></div>
+
+          <div class="relative rounded-[2rem] bg-mist p-3 shadow-soft">
+            <div class="photo-frame overflow-hidden rounded-[1.5rem] bg-[#d9e1d4]">
+
+              <img
+                src="images/jai.jpg"
+                alt="Portrait of Jiro Dillera"
+                class="h-full min-h-[390px] w-full object-cover"
+              >
+            </div>
+          </div>
+
+          <div class="absolute -bottom-8 right-3 rounded-2xl border border-ink/10 bg-paper px-5 py-4 shadow-soft">
+            <p class="font-display text-3xl">Jiro Dillera</p>
+            <p class="mt-1 text-xs text-ink/55">
+              Learning • Building • Improving
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PERSONAL STATEMENT -->
+    <section class="border-y border-ink/10 bg-paper">
+      <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-5 py-5 text-xs font-bold uppercase tracking-[.16em] text-moss md:px-8">
+        <span>Creative thinking</span>
+        <span class="text-sage">✳</span>
+        <span>Technology</span>
+        <span class="text-sage">✳</span>
+        <span>Meaningful solutions</span>
+        <span class="text-sage">✳</span>
+        <span>Always learning</span>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT ME -->
+    <section id="about" class="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
+
+      <div class="mt-5 grid gap-10 md:grid-cols-[.8fr_1.2fr] md:gap-20">
+
+        <div>
+          <h2 class="section-title">
+            A little<br>
+            <span class="italic text-moss">about me.</span>
+          </h2>
+
+          <p class="mt-6 text-sm leading-7 text-ink/55">
+            A student, a problem-solver in progress, and someone who enjoys discovering what technology can make possible.
+          </p>
+        </div>
+
+        <div class="space-y-5 text-base leading-8 text-ink/75">
+
+          <p>
+            Hi! I'm Jiro Dillera, an Information Technology student from Roxas City, Capiz. I'm currently developing my skills in programming, web development, database management, and user interface design.
+          </p>
+
+          <p>
+            I enjoy working on school projects that allow me to explore technology and turn ideas into something useful. Whether it's planning a system, organizing data, designing a website, or writing code, I find it interesting to see how everything comes together.
+          </p>
+
+          <p>
+            I'm still learning and discovering new things along the way. I know there's a lot more for me to explore, but I see every project as an opportunity to gain experience, learn from my mistakes, solve problems, and become better at what I do.
+          </p>
+
+          <div class="rounded-2xl border border-sage/30 bg-mist/70 p-6">
+            <p class="font-display text-2xl leading-snug">
+              "Keep learning. Keep creating. Make every small improvement count."
+            </p>
+
+            <p class="mt-3 text-xs font-bold uppercase tracking-[.15em] text-moss">
+              — Jiro Dillera
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. VIDEO INTRODUCTION -->
+    <section id="video" class="bg-ink py-20 text-cream md:py-24">
+
+      <div class="mx-auto grid max-w-6xl gap-10 px-5 md:grid-cols-[.8fr_1.2fr] md:items-center md:px-8">
+
+        <div>
+          <h2 class="section-title mt-5 text-cream">
+            A quick<br>
+            <span class="italic text-[#B8CBB7]">introduction.</span>
+          </h2>
+        </div>
+
+        <div class="rounded-3xl border border-cream/15 bg-white/5 p-3">
+
+          <video
+            class="aspect-video w-full rounded-2xl bg-black object-cover"
+            controls
+            preload="metadata"
+            poster="video/intro.mp4"
+          >
+            <source src="video/intro.mp4" type="video/mp4">
+          </video>
+
+          <div class="flex flex-wrap items-center justify-between gap-2 px-3 py-4">
+            <span class="text-sm font-semibold">Meet Jiro</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SKILLS AND TOOLS -->
+    <section id="skills" class="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
+
+      <div class="mt-5 flex flex-col justify-between gap-5 md:flex-row md:items-end">
+
+        <h2 class="section-title">
+          Tools in my<br>
+          <span class="italic text-moss">toolbox.</span>
+        </h2>
+
+        <p class="max-w-md text-sm leading-7 text-ink/60">
+          These are technologies and areas I've explored through coursework and academic projects. I'm continuing to develop my skills with practice.
+        </p>
+
+      </div>
+
+      <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+
+        <article class="skill-card">
+          <div class="skill-icon">⌘</div>
+          <h3>Web development</h3>
+          <p>HTML · CSS · Tailwind CSS</p>
+          <span class="skill-note">Building and styling responsive web pages.</span>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon">{}</div>
+          <h3>Programming</h3>
+          <p>Python</p>
+          <span class="skill-note">Practicing programming logic and desktop GUI development.</span>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon">▦</div>
+          <h3>Database concepts</h3>
+          <p>Tables · Relationships · Queries</p>
+          <span class="skill-note">Organizing records and understanding how data connects.</span>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon">✳</div>
+          <h3>UI / UX design</h3>
+          <p>Figma</p>
+          <span class="skill-note">Planning layouts and user-friendly interfaces.</span>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon">⌁</div>
+          <h3>Problem solving</h3>
+          <p>Research · Testing · Debugging</p>
+          <span class="skill-note">Learning to break challenges into manageable steps.</span>
+        </article>
+
+        <article class="skill-card skill-card-dark">
+          <div class="skill-icon">↗</div>
+          <h3>Always improving</h3>
+          <p>Curiosity is part of the process.</p>
+          <span class="skill-note">Exploring new tools and finding better ways to build.</span>
+        </article>
+
+      </div>
+    </section>
+
+
+<!-- 5. PROJECTS -->
+<section id="projects" class="bg-mist/70 py-20 md:py-28">
+
+  <div class="mx-auto max-w-6xl px-5 md:px-8">
+
+    <!-- SECTION HEADER -->
+    <div class="flex flex-col justify-between gap-5 md:flex-row md:items-end">
+
+      <h2 class="section-title">
+        Ideas made<br>
+        <span class="italic text-moss">real.</span>
+      </h2>
+
+      <p class="max-w-md text-sm leading-7 text-ink/60">
+        Three academic projects that showcase my experience in programming, database management, web development, and problem-solving.
+      </p>
+
+    </div>
+
+    <!-- THREE PROJECT CARDS -->
+    <div class="mt-12 grid grid-cols-1 items-stretch gap-6 sm:grid-cols-2 lg:grid-cols-3">
+
+      <!-- PROJECT 01: VELTRIX -->
+      <article class="project-card flex h-full flex-col">
+
+        <div class="project-visual project-visual-four">
+
+          <div class="veltrix-card">
+            <span>VELTRIX / CHECKOUT</span>
+
+            <strong>
+              Order<br>
+              confirmed.
+            </strong>
+
+            <div class="veltrix-button">
+              CONTINUE ↗
+            </div>
+          </div>
+
+        </div>
+
+        <div class="flex flex-1 flex-col p-6 md:p-7">
+
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="project-type">UI / UX prototype</span>
+            <span class="text-xs text-ink/40">Interface design</span>
+          </div>
+
+          <h3 class="mt-4 font-display text-2xl leading-tight">
+            VELTRIX Payment Flow
+          </h3>
+
+          <p class="mt-3 flex-1 text-sm leading-7 text-ink/65">
+            A Figma website prototype for an in-game items marketplace, featuring product browsing, payment processing, and order confirmation screens.
+          </p>
+
+          <div class="mt-5 border-t border-ink/10 pt-4 text-xs leading-6 text-ink/55">
+            <b class="text-ink">My role:</b> UI/UX prototype designer<br>
+            <b class="text-ink">Tools:</b> Figma, Wireframing, Prototyping
+          </div>
+
+        </div>
+      </article>
+
+      <!-- PROJECT 02: AGRIBENEFICIARY MANAGEMENT SYSTEM -->
+      <article class="project-card flex h-full flex-col">
+
+        <div class="project-visual project-visual-two">
+
+          <div class="agri-card">
+            <span>AGRI / BENEFICIARIES</span>
+
+            <strong>
+              Clear updates.<br>
+              Better access.
+            </strong>
+
+            <div class="agri-row">
+              <i></i><i></i><i></i>
+            </div>
+
+            <small>PROGRAM INFORMATION • RELEASES</small>
+          </div>
+
+        </div>
+
+        <div class="flex flex-1 flex-col p-6 md:p-7">
+
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="project-type">Database system</span>
+            <span class="text-xs text-ink/40">Data management</span>
+          </div>
+
+          <h3 class="mt-4 font-display text-2xl leading-tight">
+            AgriBeneficiary Management System
+          </h3>
+
+          <p class="mt-3 flex-1 text-sm leading-7 text-ink/65">
+            A database project designed to organize farmer records, barangays, agricultural programs, benefit release schedules, and distribution records.
+          </p>
+
+          <div class="mt-5 border-t border-ink/10 pt-4 text-xs leading-6 text-ink/55">
+            <b class="text-ink">My role:</b> Student project developer<br>
+            <b class="text-ink">Tools:</b> Microsoft Access, Database Design
+          </div>
+
+        </div>
+      </article>
+
+      <!-- PROJECT 03: PHOTO GALLERY WEBSITE -->
+      <article class="project-card flex h-full flex-col">
+
+        <div class="project-visual project-visual-three">
+
+          <div class="gallery-grid">
+            <i></i>
+            <i></i>
+            <i></i>
+            <i></i>
+            <i></i>
+            <i></i>
+          </div>
+
+        </div>
+
+        <div class="flex flex-1 flex-col p-6 md:p-7">
+
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="project-type">Website</span>
+            <span class="text-xs text-ink/40">Front-end</span>
+          </div>
+
+          <h3 class="mt-4 font-display text-2xl leading-tight">
+            Photo Gallery Website
+          </h3>
+
+          <p class="mt-3 flex-1 text-sm leading-7 text-ink/65">
+            A responsive photo gallery website using a green color palette, CSS Grid, flexible layouts, and hover effects to display images in an organized and creative way.
+          </p>
+
+          <div class="mt-5 border-t border-ink/10 pt-4 text-xs leading-6 text-ink/55">
+            <b class="text-ink">My role:</b> Designer and developer<br>
+            <b class="text-ink">Tools:</b> HTML, CSS, CSS Grid, Flexbox
+          </div>
+
+        </div>
+      </article>
+
+    </div>
+
+    <p class="mt-7 text-xs leading-6 text-ink/45">
+      These project summaries describe academic work. Update any details, screenshots, and roles so they accurately match your completed work.
+    </p>
+
+  </div>
+</section>
+
+<!-- EXHIBITION SECTION -->
+<section id="exhibition" class="exhibition-section">
+  <div class="exhibition-container">
+
+    <div class="exhibition-heading">
+      <span class="exhibition-label">MY GALLERY</span>
+      <h2 class="section-title">
+        A glimpse of<br>
+        <span class="italic text-moss">my journey.</span>
+      </h2>
+      
+      <p>
+        I enjoyed walking around, trying different activities, and discovering the creative projects made by the students. My favorite part was the DIY photobooth because it allowed us to take pictures, laugh together, and create memories that I will surely remember. I also enjoyed playing the case game, even though it challenged my patience and problem-solving skills.
+      </p>
+
+      <p>
+        What made the experience special for me was seeing how students like us could turn their simple ideas into something meaningful and interactive. It made me realize that creating a project is not just about coding or technology but also about imagination, effort, and working together. As an IT student, seeing their outputs made me excited and motivated to create something of my own when I reach 3rd year. It also made me wonder what ideas I could bring to life and what new things I could learn along the way. Hopefully, I can develop a project that is not only creative and interesting but also useful to other people.
+      </p>
+      <p>
+        Overall, the exhibit was more than just an opportunity to look at different projects. It gave me inspiration, new ideas, and a reminder that even a simple idea can become something amazing when we put our effort and passion into it.
+      </p>
+    </div>
+
+    <div class="exhibition-grid">
+
+      <!-- PICTURE 1 -->
+      <div class="exhibition-item">
+        <div class="exhibition-image">
+          <img src="images/happyfam.jpg"
+               alt="Exhibition picture 1">
+        </div>
+        <div class="exhibition-caption">
+          <h3>Learning and Exploring with Others</h3>
+        </div>
+      </div>
+
+      <!-- PICTURE 2 -->
+      <div class="exhibition-item">
+        <div class="exhibition-image">
+          <img src="images/singhvengers.jpg"
+               alt="Exhibition picture 2">
+        </div>
+        <div class="exhibition-caption">
+          <h3>Creative Experiences</h3>
+        </div>
+      </div>
+
+      <!-- PICTURE 3 -->
+      <div class="exhibition-item">
+        <div class="exhibition-image">
+          <img src="images/memolock.jpg"
+               alt="Exhibition picture 3">
+        </div>
+        <div class="exhibition-caption">
+          <h3>Memorable Moments</h3>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <!-- 6. CONTACT -->
+    <section id="contact" class="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
+
+      <div class="rounded-[2rem] bg-ink px-7 py-12 text-cream shadow-soft md:px-14 md:py-16">
+
+        <div class="mt-5 grid gap-10 md:grid-cols-[1.2fr_.8fr] md:items-end">
+
+          <div>
+            <h2 class="font-display text-5xl leading-[1.05] sm:text-6xl">
+              Have something<br>
+              <span class="italic text-[#B8CBB7]">in mind?</span>
+            </h2>
+
+            <p class="mt-6 max-w-lg text-sm leading-7 text-cream/65">
+              I'm always open to learning, sharing ideas, and connecting with people who enjoy creating meaningful things with technology.
+            </p>
+          </div>
+
+          <div class="space-y-4">
+
+            <!-- Replace with your real email -->
+            <a href="jirodillera0110@gmail.com" class="contact-link">
+              jirodillera0110@gmail.com <span>↗</span>
+            </a>
+
+            <!-- Replace with your real social profile URLs -->
+            <a href="https://github.com/jirodillera0110-oss" target="_blank" rel="noopener noreferrer" class="contact-link">
+              GitHub <span>↗</span>
+            </a>
+
+            <a href="https://www.facebook.com/jiro.dillera" target="_blank" rel="noopener noreferrer" class="contact-link">
+              Facebook <span>↗</span>
+            </a>
+
+          </div>
+        </div>
+
+        <div class="mt-14 flex flex-wrap items-center justify-between gap-4 border-t border-cream/15 pt-6 text-xs text-cream/45">
+
+          <span>Thanks for stopping by.</span>
+
+          <a href="#home" class="font-bold text-cream transition hover:text-sage">
+            BACK TO TOP ↑
+          </a>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="px-5 pb-8 text-center text-xs text-ink/45">
+    © 2026 Jiro Dillera. Designed with curiosity, passion, and creativity.
+  </footer>
+
+</body>
+</html>
